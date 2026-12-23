@@ -178,17 +178,21 @@ three-shot / spread / rapid-volley form.
 
 The multi-shot version is not part of the baseline Ability.
 
-## Utility — Backstep
+## Utility — Smoke Step
 
-Backstep is a spacing-restoration tool.
+Smoke Step is a short Ranger hop that creates tactical ranged space.
 
-It is intended for situations where an enemy has breached Ranger's preferred
-distance.
+Ranger hops a short distance away from the threat and applies directional Fear
+to enemies caught near the departure point.
 
-Ranger turns away from the threat, rapidly moves toward useful bow spacing and
-then immediately returns to normal autonomous ranged combat.
+Affected enemies are guided broadly opposite Ranger's hop direction, while a
+weaker lateral steering force funnels them toward that direction's centre
+corridor.
 
-A dust burst reinforces the movement presentation.
+The intended result is disengagement plus enemy formation setup, rather than
+long-distance Ranger repositioning.
+
+Smoke Step replaces the earlier long-distance Backstep design.
 
 ## Sustain — Guard
 

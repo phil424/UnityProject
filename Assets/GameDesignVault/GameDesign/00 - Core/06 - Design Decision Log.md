@@ -1308,3 +1308,25 @@ Guard when immediate escape / spacing is insufficient.
 - multi-shot behaviour is reserved for future Ability Evolution;
 - Ranger Mastery should reinforce this proven ranged identity;
 - automatic kiting remains separate from the baseline navigation AI.
+
+
+## 2026-12-23 — Ranger Utility becomes Smoke Step
+
+### Decision
+
+Ranger's Utility Ability is Smoke Step, replacing Backstep.
+
+Smoke Step is a short hop with directional Fear, used for disengagement and
+enemy formation setup.
+
+### Reason
+
+The long-distance Backstep design, including its route-constrained and
+safe-destination experiments, did not work as a contextual spacing tool.
+
+### Implications
+
+- the 2026-09-27 "Ranger core identity centres on range control" entry refers to
+  Backstep; read it as Smoke Step;
+- Ranger's identity remains range control, with Power Shot as Signature and
+  Guard as Sustain.

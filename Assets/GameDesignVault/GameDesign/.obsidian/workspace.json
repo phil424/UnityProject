@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Roadmap"
             }
+          },
+          {
+            "id": "27cadb8f763f38a4",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -186,10 +199,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "57c7e95b4b97b861",
+  "active": "ef2b5fd24fc90e6a",
   "lastOpenFiles": [
-    "Technical/Targeting, Tactics and Encounter Direction.md",
+    "Design/Characters/Characters.md.tmp.20524.e9e23524aa08",
     "ProjectManagement/Roadmap.md",
+    "Untitled.md",
+    "Technical/Targeting, Tactics and Encounter Direction.md",
     "00 - Core/What is the game/Narrative Framework.md",
     "Technical/Character Stats.md",
     "ProjectManagement/O4 Buildcraft Inventory.md",
@@ -218,7 +233,6 @@
     "Design/Characters/Characters.md",
     "Guides/How-To/Author Run Rewards.md.meta",
     "Technical/Character Mastery.md",
-    "Design/Weapon Mods.md",
     "Guides/How-To.meta",
     "Guides.meta",
     "Guides/How-To/Author Character Mastery Trees.md.meta",
